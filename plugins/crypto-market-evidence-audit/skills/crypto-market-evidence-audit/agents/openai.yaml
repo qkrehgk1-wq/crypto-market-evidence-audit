@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crypto Evidence Audit"
+  short_description: "Audit crypto strategy data and validation evidence"
+  default_prompt: "Use $crypto-market-evidence-audit to audit this crypto strategy and its evidence."

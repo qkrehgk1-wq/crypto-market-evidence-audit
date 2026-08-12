@@ -1,0 +1,15 @@
+{
+  "name": "crypto-market-evidence-audit",
+  "owner": {
+    "name": "qkrehgk1-wq"
+  },
+  "description": "Audits a crypto trading strategy's data, execution assumptions, and validation evidence for lookahead bias, cost omission, and overfitting before it goes anywhere near live capital. Never approves live trading -- that stays a human decision.",
+  "plugins": [
+    {
+      "name": "crypto-market-evidence-audit",
+      "source": "./plugins/crypto-market-evidence-audit",
+      "description": "Treats a crypto strategy as a falsifiable hypothesis and audits it: point-in-time data integrity, lookahead/executability, multiple-testing correction (deflated Sharpe, PBO via CSCV, with runnable reference implementations), regime stress, and forward evidence. Issues REJECT / COLLECT / PAPER / REVIEW -- never LIVE_APPROVED.",
+      "category": "domain-expertise"
+    }
+  ]
+}
