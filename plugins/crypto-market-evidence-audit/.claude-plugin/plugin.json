@@ -1,0 +1,8 @@
+{
+  "name": "crypto-market-evidence-audit",
+  "description": "Treats a crypto trading strategy as a falsifiable hypothesis and audits its data, execution assumptions, and validation evidence -- point-in-time integrity, lookahead bias, cost realism, multiple-testing correction (deflated Sharpe / PBO with runnable reference implementations), regime stress, and forward evidence. Issues REJECT / COLLECT / PAPER / REVIEW. Never issues LIVE_APPROVED -- live capital allocation stays an accountable human decision.",
+  "version": "1.0.0",
+  "author": { "name": "qkrehgk1-wq" },
+  "license": "MIT",
+  "keywords": ["crypto", "trading", "backtesting", "quant", "risk", "overfitting"]
+}
